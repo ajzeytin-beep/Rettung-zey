@@ -29,7 +29,9 @@ RS.entscheidungen = {
     ['RTW + NA nachfordern, nicht bewegen, beruhigen', 'Patienten zum Auto gehen lassen, Klinik ist nah'],
     ['RR an beiden Armen, Pulse beidseits, BE-FAST, Beine prüfen', 'Nur einmal RR rechts messen'],
     ['Kein ASS, kein Heparin', 'ASS 250 mg i.v. wegen Brustschmerz'],
-    ['Klinik mit Herz-/Gefäßchirurgie, Meldung mit RR-Differenz', 'Hausarzt informieren, Schmerzmittel geben']
+    ['Klinik mit Herz-/Gefäßchirurgie, Meldung mit RR-Differenz', 'Hausarzt informieren, Schmerzmittel geben'],
+    ['Die Dissektion dehnt sich aus – Pulse prüfen und melden', 'Eingeschlafenes Bein durch das Sitzen'],
+    ['Nein – RR-Senkung und Analgesie durch den Notarzt', 'Ja, Nitro-Spray senkt den Druck schnell']
   ],
   f5: [
     ['Aufklären, NA nachfordern, dokumentieren, Unterschrift + Zeuge – nicht gegen seinen Willen mitnehmen', 'Gegen seinen Willen mitnehmen, er ist ja krank'],
@@ -55,7 +57,9 @@ RS.entscheidungen = {
     ['Kind beruhigen, auf Mamas Schoß lassen, nicht in den Rachen schauen', 'Mit dem Spatel in den Rachen schauen'],
     ['Kühle, feuchte Luft, O₂ nur bei niedriger SpO₂, bei Ruhestridor NA', 'Routinemäßig O₂-Maske fest aufsetzen'],
     ['Adrenalin vernebelt und Prednisolon-Zäpfchen', 'Salbutamol und Ipratropium vernebeln'],
-    ['Epiglottitis und Fremdkörperaspiration', 'Asthma und Pneumonie']
+    ['Epiglottitis und Fremdkörperaspiration', 'Asthma und Pneumonie'],
+    ['Alarmzeichen: drohende Erschöpfung – NA, SpO₂, Beatmung bereit', 'Das Kind beruhigt sich, Einsatz kann beendet werden'],
+    ['Auf dem Schoß der Mutter, sitzend, Mutter fährt mit', 'Allein auf der Trage festgeschnallt, Mutter fährt hinterher']
   ],
   f9: [
     ['Max. 10 s Atmung prüfen – Schnappatmung = Reanimation', 'Eine Minute lang Puls und Atmung beobachten'],
@@ -77,7 +81,9 @@ RS.entscheidungen = {
     ['TVT mit Lungenembolie – Panik ist Ausschlussdiagnose', 'Panikattacke – Tütenatmung'],
     ['O₂ hochdosiert über Maske, kein CPAP', 'CPAP mit hohem Druck'],
     ['Oberkörper hoch, nicht laufen lassen, Bein nicht massieren', 'Wade massieren, Patientin zum RTW laufen lassen'],
-    ['NA + RTW, RR engmaschig, Klinik mit CT und Intensiv', 'N-KTW reicht, Hausarzt morgen']
+    ['NA + RTW, RR engmaschig, Klinik mit CT und Intensiv', 'N-KTW reicht, Hausarzt morgen'],
+    ['Instabile LAE: NA, Pads kleben, als Notfall voranmelden', 'Panik nimmt zu – beruhigend zureden und abwarten'],
+    ['Lyse unter CPR möglich – dann lange weiter reanimieren', 'Bei Lungenembolie ist Reanimation sinnlos']
   ],
   f12: [
     ['Akut dekompensierte Herzinsuffizienz mit Lungenödem', 'Pneumonie mit Fieber'],
@@ -90,13 +96,17 @@ RS.entscheidungen = {
     ['Hitzschlag – lebensgefährlich', 'Harmlose Hitzeerschöpfung'],
     ['Raus aus der Sonne, NA + RTW nachfordern', 'Im Schatten Wasser trinken lassen'],
     ['Entkleiden, befeuchten, fächeln, Kühlpacks an Hals, Achseln, Leisten', 'Fiebersaft geben und abwarten'],
-    ['Fiebermittel und Trinken bei Eintrübung', 'Aktive Kühlung']
+    ['Fiebermittel und Trinken bei Eintrübung', 'Aktive Kühlung'],
+    ['Schützen, Atemweg, O₂, weiter kühlen, BZ, NA', 'Kühlung stoppen, damit er nicht zittert'],
+    ['Bis ca. 38,5–39 °C, dann engmaschig kontrollieren', 'So lange, bis er zittert und friert']
   ],
   f14: [
     ['Eigenschutz: Handschuhe, Spritze in Abwurfbehälter', 'Sofort die Taschen nach Drogen durchsuchen'],
     ['NA nachfordern, Atemweg freimachen, Guedel/Wendl, Absaugen', 'Patient in Bauchlage drehen'],
     ['Nein – Beutel-Masken-Beatmung mit O₂, ca. 10/min', 'Ja, 15 l über Maske reichen'],
-    ['Naloxon langsam titrieren (Ziel Atmung), danach immer Klinik', 'Naloxon schnell hochdosiert, danach kann er gehen']
+    ['Naloxon langsam titrieren (Ziel Atmung), danach immer Klinik', 'Naloxon schnell hochdosiert, danach kann er gehen'],
+    ['Rückfallgefahr erklären, Eigenschutz, ggf. Polizei, dokumentieren', 'Ihn gehen lassen, er atmet ja wieder'],
+    ['Fundsituation, AF/SpO₂ vorher-nachher, Naloxon mit Uhrzeit', 'Nur „Drogenpatient, wach geworden“']
   ],
   f15: [
     ['Fieberkrampf', 'Epilepsie, Medikation unnötig zu klären'],
@@ -122,13 +132,17 @@ RS.entscheidungen = {
     ['Sepsis – qSOFA 3/3', 'Demenz, wie immer'],
     ['Medikamentenplan, Verfügung, Betreuer, Normalzustand erfragen', 'Keine Fragen, schnell losfahren'],
     ['xABCDE, Fokus suchen, Hypotonie lagern, NA für Volumen', 'Fiebersaft und Decke, dann abwarten'],
-    ['„Verdacht Sepsis Fokus Harnwege“ mit Werten, voranmelden', '„Oma ist etwas verwirrt“']
+    ['„Verdacht Sepsis Fokus Harnwege“ mit Werten, voranmelden', '„Oma ist etwas verwirrt“'],
+    ['Flach, Beine hoch, Wärme, NA drängen', 'Aufsetzen, damit sie wach bleibt'],
+    ['Sepsis-Voranmeldung – Antibiose so früh wie möglich', 'Dass sie Pflegegrad 3 hat']
   ],
   f19: [
     ['Hyperkaliämie nach ausgefallener Dialyse', 'Hypoglykämie'],
     ['Hohe spitze T-Wellen, breite QRS', 'ST-Senkungen und hohe P-Wellen'],
     ['Kein RR, kein Zugang, keine Stauung – Schwirren tasten', 'RR am Shunt-Arm, der ist gut zugänglich'],
-    ['NA, Pads kleben, keine großzügige Infusion, Klinik mit Dialyse', '1000 ml Infusion zur Kreislaufstütze']
+    ['NA, Pads kleben, keine großzügige Infusion, Klinik mit Dialyse', '1000 ml Infusion zur Kreislaufstütze'],
+    ['Drohender Kreislaufstillstand – Pads, Reanimationsbereitschaft', 'Normale Schwankung, abwarten'],
+    ['Hyperkaliämie aus den 4 H', 'Spannungspneumothorax']
   ],
   f20: [
     ['Tachyarrhythmia absoluta bei Vorhofflimmern', 'Sinustachykardie'],
@@ -140,7 +154,9 @@ RS.entscheidungen = {
     ['AV-Block III° – P und QRS unabhängig', 'Sinusbradykardie bei Sportler'],
     ['Adams-Stokes-Anfälle – lebensbedrohlich', 'Harmlose Kreislaufschwäche'],
     ['Flach lagern, NA, Pads kleben (Schrittmacher)', 'Aufsetzen und Kaffee anbieten'],
-    ['Kardiologie mit Schrittmacher, voranmelden', 'Hausarzt am nächsten Tag']
+    ['Kardiologie mit Schrittmacher, voranmelden', 'Hausarzt am nächsten Tag'],
+    ['Puls/Atmung prüfen, kein Puls → CPR beginnen', 'Warten, bis der Rhythmus wiederkommt'],
+    ['Ereignisse, CPR-Dauer, EKG-Ausdruck, Medikamente', 'Nur die aktuelle Herzfrequenz']
   ],
   f22: [
     ['Absichern, NA, RTW, Polizei – Traumazentrum', 'Nur RTW, Polizei kommt von selbst'],
@@ -192,7 +208,9 @@ RS.entscheidungen = {
     ['Status epilepticus – Notfall', 'Normaler Anfall, abwarten'],
     ['Schützen, nicht festhalten, nichts in den Mund, NA', 'Festhalten und Beißkeil einführen'],
     ['Benzodiazepin nach SOP/NA, z. B. Midazolam i.n./i.m.', 'Paracetamol i.v.'],
-    ['Atemweg, Seitenlage, BZ – Atemdepression beachten', 'Sofort aufsetzen und befragen']
+    ['Atemweg, Seitenlage, BZ – Atemdepression beachten', 'Sofort aufsetzen und befragen'],
+    ['Atemweg, Beutel-Beatmung, NA – Flumazenil nur nach NA', 'Sofort Flumazenil geben, egal was passiert'],
+    ['Status ist immer Klinik – Ursache klären', 'Er kennt das ja, Hausarzt reicht']
   ],
   f30: [
     ['Eigenschutz, Absprache Polizei, einer spricht, Abstand', 'Schnell hinlaufen und festhalten'],
@@ -217,13 +235,17 @@ RS.entscheidungen = {
     ['Fremdkörperaspiration', 'Pseudokrupp'],
     ['5 Rückenschläge, dann 5 Thoraxstöße bzw. Oberbauchkompressionen', 'Blind mit dem Finger im Mund auswischen'],
     ['Atemweg öffnen, 5 Beatmungen, CPR 15 : 2', 'Kopfüber schütteln'],
-    ['Nein – immer Kinderklinik', 'Ja, das Kind weint ja wieder']
+    ['Nein – immer Kinderklinik', 'Ja, das Kind weint ja wieder'],
+    ['Husten ist wirksam → Schläge stoppen, beobachten', 'Weiter Rückenschläge, bis der Fremdkörper sichtbar ist'],
+    ['Art des Fremdkörpers, Zeit, Maßnahmen', 'Nur dass es gehustet hat']
   ],
   f34: [
     ['Anaphylaxie mit Atem- und Kreislaufbeteiligung', 'Lokale Stichreaktion'],
     ['0,3 mg i.m. Oberschenkel außen', '0,5 mg i.v. unverdünnt'],
     ['O₂, NA, halb liegend mit Beinen hoch, Eltern einbeziehen', 'Kind herumlaufen lassen zur Ablenkung'],
-    ['Immer Klinik – biphasische Reaktion', 'Nach Besserung zurück an den See']
+    ['Immer Klinik – biphasische Reaktion', 'Nach Besserung zurück an den See'],
+    ['Zweite Adrenalin-Dosis i.m., Schocklage, NA', 'Abwarten – Adrenalin braucht 30 Minuten'],
+    ['(Alter + 4) × 2 ≈ 22 kg', 'Alter × 10 = 70 kg']
   ],
   f35: [
     ['Geburt vor Ort vorbereiten, NA nachfordern', 'Schnell losfahren, das Kind kommt im RTW'],
@@ -311,7 +333,9 @@ RS.entscheidungen = {
     ['Blass, Übelkeit, Diabetiker, Bradykardie', 'Typischer Hexenschuss'],
     ['12-Kanal in 10 min, RR beidseits, Monitoring', 'Schmerzsalbe und Wärmekissen'],
     ['STEMI → RTW + NA, nicht laufen lassen, HKL', 'Mit dem N-KTW in die Orthopädie'],
-    ['Patient kritischer als gemeldet → sofort nachfordern', 'Das Stichwort der Leitstelle gilt immer']
+    ['Patient kritischer als gemeldet → sofort nachfordern', 'Das Stichwort der Leitstelle gilt immer'],
+    ['Sofort defibrillieren und CPR beginnen', 'Erst auf den Notarzt warten'],
+    ['Du als Einsatzführer – Aufgaben verteilen, Zeiten dokumentieren', 'Niemand, jeder macht, was er kann']
   ],
   n13: [
     ['Auslöser, Prodromi, kurze Dauer, schnelle Erholung', 'Bewusstlosigkeit beim Sport ohne Vorzeichen'],
