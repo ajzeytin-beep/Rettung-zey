@@ -163,6 +163,9 @@
     if (timer) { clearInterval(timer); timer = null; }
     var t = location.hash.slice(1) || 'start';
     var teil = t.split('-'), name = teil[0], arg = teil.slice(1).join('-');
+    // Adressteile kommen von außen (Links): nur Buchstaben und Ziffern zulassen
+    if (!/^[a-z]+$/i.test(name)) name = 'start';
+    if (!/^[a-z0-9]*$/i.test(arg)) arg = '';
     var bereich = BEREICH[name] || name;
     document.querySelectorAll('[data-nav]').forEach(function (b) {
       var n = b.getAttribute('data-nav');
@@ -175,7 +178,7 @@
     tagMerken();
   }
 
-  function zurueck(ziel, text) { return '<button class="zurueck" data-gehe="' + ziel + '">' + ico('zurueck') + esc(text) + '</button>'; }
+  function zurueck(ziel, text) { return '<button class="zurueck" data-gehe="' + esc(ziel) + '">' + ico('zurueck') + esc(text) + '</button>'; }
   function balken(p, ok) { return '<div class="balken' + (ok ? ' ok' : '') + '"><span style="width:' + p + '%"></span></div>'; }
   function toast(t) {
     var el = document.createElement('div'); el.className = 'toast'; el.textContent = t; document.body.appendChild(el);
@@ -283,6 +286,7 @@
   VIEWS.quiz = function (v, arg) {
     if (arg) {
       var pool = arg === 'alle' ? RS.fragen : RS.fragen.filter(function (q) { return q.m === arg; });
+      if (!pool.length) return VIEWS.quiz(v);
       return starteQuiz(v, mischen(pool), { titel: arg === 'alle' ? 'Alle Fragen' : modulName(arg), modus: 'uebung', zurueck: arg === 'alle' || arg === 'medis' ? 'quiz' : 'modul-' + arg });
     }
     var ids = RS.module.map(function (m) { return m.id; }).concat(['medis', 'akronyme']);
@@ -315,7 +319,7 @@
   VIEWS.schwaechen = function (v, modul) {
     var s = schwaechen(modul || null);
     if (!s.length) {
-      v.innerHTML = zurueck('quiz', 'Quiz') + '<div class="feld stapel"><h2>Keine offenen Fehler</h2><p class="muted">Alle Fragen' + (modul ? ' in „' + esc(modulName(modul)) + '“' : '') + ', die du bisher beantwortet hast, waren beim letzten Versuch richtig. Starte ein Quiz, um neue Fragen zu bearbeiten.</p><button class="btn" data-gehe="quiz-' + (modul || 'alle') + '" style="align-self:flex-start">Fragen üben</button></div>';
+      v.innerHTML = zurueck('quiz', 'Quiz') + '<div class="feld stapel"><h2>Keine offenen Fehler</h2><p class="muted">Alle Fragen' + (modul ? ' in „' + esc(modulName(modul)) + '“' : '') + ', die du bisher beantwortet hast, waren beim letzten Versuch richtig. Starte ein Quiz, um neue Fragen zu bearbeiten.</p><button class="btn" data-gehe="quiz-' + esc(modul || 'alle') + '" style="align-self:flex-start">Fragen üben</button></div>';
       return;
     }
     starteQuiz(v, mischen(s), { titel: 'Fehler üben' + (modul ? ' · ' + modulName(modul) : ''), modus: 'uebung', wiederholen: true, zurueck: 'quiz' });

@@ -1,5 +1,5 @@
 // Offline-Cache für „Lernen mit Rettung ZTN“. Bei Änderungen VERSION erhöhen.
-const VERSION = 'rsplus-v6';
+const VERSION = 'rsplus-v7';
 const DATEIEN = [
   './', './index.html', './manifest.webmanifest', './css/app.css', './css/fonts.css', './js/app.js',
   './js/data/akronyme.js', './js/data/module.js', './js/data/fragen.js', './js/data/medikamente.js',
@@ -22,8 +22,10 @@ self.addEventListener('fetch', (e) => {
   const eigen = new URL(e.request.url).origin === self.location.origin;
   if (!eigen) return;
   e.respondWith(fetch(e.request).then((r) => {
-    const kopie = r.clone();
-    caches.open(VERSION).then((c) => c.put(e.request, kopie));
+    if (r.ok) {
+      const kopie = r.clone();
+      caches.open(VERSION).then((c) => c.put(e.request, kopie));
+    }
     return r;
   }).catch(() => caches.match(e.request, { ignoreSearch: true }).then((r) => r || caches.match('./index.html'))));
 });
