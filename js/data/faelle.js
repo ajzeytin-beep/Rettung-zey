@@ -47,7 +47,9 @@ RS.faelle = [
       { q: 'Erste Maßnahmen?', a: 'RTW und Notarzt nachfordern, Patient nicht bewegen, beruhigen.' },
       { q: 'Welche gezielten Untersuchungen?', a: 'RR an beiden Armen (ab 20 mmHg Differenz verdächtig), Pulse beidseits inkl. Leiste und Füße. D: BE-FAST, Beine auf Lähmung prüfen.' },
       { q: 'Welche Medikamente sind tabu?', a: 'Kein ASS, kein Heparin.' },
-      { q: 'Zielklinik und Meldung?', a: 'Klinik mit Herz-/Gefäßchirurgie. „Verdacht auf Aortendissektion, RR-Differenz 50 mmHg, rechts 170/95, links 120/70, kein ASS gegeben.“' }
+      { q: 'Zielklinik und Meldung?', a: 'Klinik mit Herz-/Gefäßchirurgie. „Verdacht auf Aortendissektion, RR-Differenz 50 mmHg, rechts 170/95, links 120/70, kein ASS gegeben.“' },
+      { q: 'Verlauf: Auf dem Weg zum RTW klagt er über ein taubes, kaltes linkes Bein. Was bedeutet das?', a: 'Die Dissektion betrifft die Beinarterien (Minderdurchblutung). Pulse an Leiste und Fuß im Seitenvergleich prüfen und dokumentieren, der Klinik melden – das ist ein Zeichen für die Ausdehnung.' },
+      { q: 'Er hat starke Schmerzen und RR 175/95. Darfst du als RS etwas zur Blutdrucksenkung geben?', a: 'Nein. Blutdrucksenkung und Analgesie macht der Notarzt (Ziel ist oft ein niedrigerer RR). Du sorgst für Ruhe, Monitoring und schnellen Transport.' }
     ],
     fehler: ['ASS gegeben', 'RR nur einseitig gemessen'] },
 
@@ -82,7 +84,9 @@ RS.faelle = [
       { q: 'Was ist die wichtigste Therapie?', a: 'Kind beruhigen: auf Mamas Schoß lassen, keine unnötigen Maßnahmen, nicht in den Rachen schauen. Mutter beruhigen – ihre Angst überträgt sich.' },
       { q: 'Weitere Maßnahmen?', a: 'Kühle, feuchte Luft (offenes Fenster). O₂ nur bei niedriger SpO₂, locker vorhalten. Bei Stridor in Ruhe NA + RTW.' },
       { q: 'Welche Medikamente (NA/Leitlinie)?', a: 'Vernebeltes Adrenalin, Prednisolon-Zäpfchen. Nicht Salbutamol/Atrovent (untere Atemwege).' },
-      { q: 'Welche Differenzialdiagnosen musst du kennen?', a: 'Epiglottitis (hohes Fieber, kloßige Stimme, Speichelfluss, sitzt vorgebeugt – nie hinlegen, nicht in den Rachen schauen) und Fremdkörperaspiration (plötzlich beim Spielen/Essen, kein Fieber).' }
+      { q: 'Welche Differenzialdiagnosen musst du kennen?', a: 'Epiglottitis (hohes Fieber, kloßige Stimme, Speichelfluss, sitzt vorgebeugt – nie hinlegen, nicht in den Rachen schauen) und Fremdkörperaspiration (plötzlich beim Spielen/Essen, kein Fieber).' },
+      { q: 'Verlauf: Das Kind wird plötzlich ruhig, blass, der Stridor wird leiser. Gute Nachricht?', a: 'Nein! Leiser werdender Stridor mit Blässe/Erschöpfung kann eine drohende Erschöpfung und Atemwegsverlegung bedeuten. SpO₂ messen, NA sofort, O₂ vorhalten, Beatmungsbeutel für Kinder bereit.' },
+      { q: 'Transport: Wie bringst du das Kind ins Fahrzeug?', a: 'Auf dem Arm bzw. Schoß der Mutter, sitzend, Mutter fährt mit. Kein Hinlegen, keine Trennung von der Bezugsperson.' }
     ],
     fehler: ['Salbutamol/Atrovent statt Adrenalin', 'O₂ routinemäßig', 'Epiglottitis nicht gekannt'] },
 
@@ -119,7 +123,9 @@ RS.faelle = [
       { q: 'Verdachtsdiagnose?', a: 'TVT → Lungenembolie (Langstreckenflug, Pille, Rauchen). Hyperventilation ist Ausschlussdiagnose – „Panikattacke“ nicht übernehmen.' },
       { q: 'Sauerstoff – und CPAP?', a: 'O₂ hochdosiert über Maske mit Reservoir. Kein CPAP – Überdruck belastet das rechte Herz → RR-Absturz.' },
       { q: 'Lagerung und Transport?', a: 'Oberkörper hoch, nicht laufen lassen, Bein nicht massieren.' },
-      { q: 'Nachforderung, Überwachung, Ziel?', a: 'NA + RTW (gibt meist Heparin). RR engmaschig – fällt er: instabile LAE, Reanimationsgefahr, Lyse. Klinik mit CT und Intensiv, voranmelden.' }
+      { q: 'Nachforderung, Überwachung, Ziel?', a: 'NA + RTW (gibt meist Heparin). RR engmaschig – fällt er: instabile LAE, Reanimationsgefahr, Lyse. Klinik mit CT und Intensiv, voranmelden.' },
+      { q: 'Verlauf: Im RTW fällt der RR auf 80/50, HF 135, die Patientin wird unruhig. Was jetzt?', a: 'Instabile Lungenembolie – Reanimationsgefahr. NA informieren (Lyse!), Defi-Pads kleben, flach lagern nur wenn Atmung es zulässt, Klinik als Notfall voranmelden.' },
+      { q: 'Sie wird bewusstlos ohne normale Atmung. Was ist das Besondere an dieser Reanimation?', a: 'Reanimation nach ERC; Ursache Thrombose (HITS) → der NA erwägt eine Lyse während der CPR, dann muss die Reanimation länger fortgesetzt werden (60–90 min).' }
     ],
     fehler: ['CPAP vorgeschlagen', 'LAE erst auf Nachfrage erkannt', 'Patientin laufen lassen'] },
 
@@ -142,7 +148,9 @@ RS.faelle = [
       { q: 'Verdacht und Abgrenzung?', a: 'Hitzschlag (Bewusstseinsstörung + heiße, trockene Haut) – lebensgefährlich, anders als Hitzeerschöpfung.' },
       { q: 'Sofortmaßnahmen?', a: 'Raus aus der Sonne in kühle Umgebung (RTW), NA + RTW nachfordern.' },
       { q: 'Wie kühlst du?', a: 'Aktiv: entkleiden, Haut befeuchten + fächeln, Kühlpacks an Hals, Achseln, Leisten (nicht direkt auf die Haut).' },
-      { q: 'Was ist falsch?', a: 'Fiebermittel; Trinken bei Eintrübung. Zugang + gekühlte VEL nur über NA. Seitenlage bei Eintrübung, Krampfgefahr.' }
+      { q: 'Was ist falsch?', a: 'Fiebermittel; Trinken bei Eintrübung. Zugang + gekühlte VEL nur über NA. Seitenlage bei Eintrübung, Krampfgefahr.' },
+      { q: 'Verlauf: Unter Kühlung krampft der Patient. Was tust du?', a: 'Vor Verletzungen schützen, Atemweg sichern, O₂, Zeit stoppen, Kühlung fortsetzen, BZ kontrollieren. Benzodiazepin über NA.' },
+      { q: 'Bis zu welcher Temperatur kühlst du aktiv?', a: 'Bis ca. 38,5–39 °C, dann Kühlung reduzieren und Temperatur engmaschig kontrollieren, um eine Unterkühlung zu vermeiden.' }
     ],
     fehler: ['Zugang als erste Maßnahme (Kompetenz!)', 'Aktive Kühlung und Nachforderung vergessen'] },
 
@@ -153,7 +161,9 @@ RS.faelle = [
       { q: 'Was zuerst?', a: 'Eigenschutz: Handschuhe, Spritze in Abwurfbehälter, Vorsicht bei Taschen.' },
       { q: 'Atemweg?', a: 'NA nachfordern, Atemweg freimachen (Überstrecken/Esmarch, Guedel/Wendl), Absaugbereitschaft.' },
       { q: 'Reicht eine O₂-Maske?', a: 'Nein – bei AF 5 Beutel-Masken-Beatmung mit O₂, ca. 10/min.' },
-      { q: 'Was macht der Notarzt, worauf achten?', a: 'Naloxon langsam titriert – Ziel ausreichende Atmung, nicht hellwach (Entzug, Aggression). Re-Narkotisierung möglich → immer Klinik.' }
+      { q: 'Was macht der Notarzt, worauf achten?', a: 'Naloxon langsam titriert – Ziel ausreichende Atmung, nicht hellwach (Entzug, Aggression). Re-Narkotisierung möglich → immer Klinik.' },
+      { q: 'Verlauf: Nach Naloxon atmet er ausreichend, wird wach, ist aggressiv und will gehen. Was tun?', a: 'Abstand, Eigenschutz, ruhig erklären: Naloxon wirkt kürzer als das Opioid, er kann wieder einschlafen und aufhören zu atmen. Einwilligungsfähigkeit prüfen, bei Gefahr Polizei, Ablehnung dokumentieren.' },
+      { q: 'Was dokumentierst du besonders?', a: 'Fundsituation (Spritze, Löffel), Atemfrequenz und SpO₂ vor/nach Beatmung, Naloxon-Dosis und Uhrzeit, Reaktion, Aufklärung bei Verweigerung.' }
     ],
     fehler: ['Eigenschutz vergessen', 'Bei AF 5 nur O₂-Maske'] },
 
@@ -210,7 +220,9 @@ RS.faelle = [
       { q: 'Woran denkst du, welcher Score hilft?', a: 'Sepsis. qSOFA: AF ≥ 22, Bewusstseinsänderung, RR ≤ 100 → 3/3. NEWS2 deutlich erhöht.' },
       { q: 'Welche Informationen brauchst du vom Heim?', a: 'Medikamentenplan, Vorerkrankungen, Patientenverfügung, Betreuer/Angehörige, Normalzustand („wie ist sie sonst?“), Überleitungsbogen.' },
       { q: 'Maßnahmen?', a: 'xABCDE, O₂ nach Sättigung, Flachlagerung/Beine hoch bei Hypotonie, Wärmeerhalt nicht übertreiben, Fokus suchen (Urin, Lunge, Haut, Wunden). NA nachfordern – Volumen und ggf. Noradrenalin.' },
-      { q: 'Übergabe-Kernsatz?', a: '„Verdacht auf Sepsis mit Fokus Harnwege, qSOFA 3, RR 92/55, HF 118, 39,2 °C, neu verwirrt.“ Klinik voranmelden – frühe Antibiose zählt.' }
+      { q: 'Übergabe-Kernsatz?', a: '„Verdacht auf Sepsis mit Fokus Harnwege, qSOFA 3, RR 92/55, HF 118, 39,2 °C, neu verwirrt.“ Klinik voranmelden – frühe Antibiose zählt.' },
+      { q: 'Verlauf: RR 82/48, sie wird schläfriger. Lagerung?', a: 'Flach lagern, Beine leicht hoch (wenn keine Atemnot), Wärmeerhalt, O₂ nach Ziel, NA drängen – Volumen und ggf. Noradrenalin.' },
+      { q: 'Was ist die wichtigste Information für die Klinik?', a: 'Zeitpunkt der Verschlechterung und der Sepsisverdacht – in der Klinik zählt jede Stunde bis zur Antibiose. Voranmeldung „septischer Schock“.' }
     ],
     fehler: ['Verwirrtheit als Demenz abgetan', 'Kein Fokus gesucht', 'Voranmeldung vergessen'] },
 
@@ -221,7 +233,9 @@ RS.faelle = [
       { q: 'Was vermutest du?', a: 'Hyperkaliämie (ausgefallene Dialyse) mit Bradykardie. Zusätzlich Überwässerung möglich.' },
       { q: 'Was zeigt typischerweise das EKG?', a: 'Hohe, spitze T-Wellen, flache P-Wellen, breite QRS, Bradykardie – bis Kammerflimmern oder Asystolie.' },
       { q: 'Was ist am Shunt-Arm verboten?', a: 'Kein Blutdruck, kein Zugang, keine Stauung, nichts Abschnürendes. Schwirren tasten.' },
-      { q: 'Maßnahmen und Ziel?', a: 'NA nachfordern, Monitoring, Defi-Pads kleben (Schrittmacherbereitschaft), Oberkörper leicht hoch bei Atemnot, keine großzügige Infusion. Ziel: Klinik mit Dialyse, Dialysezentrum informieren.' }
+      { q: 'Maßnahmen und Ziel?', a: 'NA nachfordern, Monitoring, Defi-Pads kleben (Schrittmacherbereitschaft), Oberkörper leicht hoch bei Atemnot, keine großzügige Infusion. Ziel: Klinik mit Dialyse, Dialysezentrum informieren.' },
+      { q: 'Verlauf: Auf dem Monitor werden die QRS-Komplexe immer breiter, HF 30. Was erwartest du?', a: 'Drohenden Kreislaufstillstand (Kammerflimmern oder Asystolie). Pads kleben, Reanimationsbereitschaft, NA: Calcium, ggf. Schrittmacher.' },
+      { q: 'Kreislaufstillstand. Welche reversible Ursache steht im Vordergrund?', a: 'Hyperkaliämie (4 H). Der NA behandelt gezielt (Calcium, Bikarbonat, Insulin/Glukose) – Dialyse in der Klinik.' }
     ],
     fehler: ['RR am Shunt-Arm gemessen', 'Infusion „zur Kreislaufstütze“ laufen lassen'] },
 
@@ -243,7 +257,9 @@ RS.faelle = [
       { q: 'Was siehst du im EKG?', a: 'P-Wellen und breite QRS laufen unabhängig voneinander, Kammerfrequenz 32 → AV-Block III°.' },
       { q: 'Was bedeuten die Bewusstlosigkeiten?', a: 'Adams-Stokes-Anfälle durch Kammerpausen – lebensbedrohlich.' },
       { q: 'Maßnahmen?', a: 'Flach lagern, nicht aufstehen lassen, O₂ nach Bedarf, NA sofort, **Pads kleben** (externer Schrittmacher), Zugang vorbereiten. Atropin oft wirkungslos, NA: Adrenalin.' },
-      { q: 'Zielklinik?', a: 'Kardiologie mit Schrittmacher-Möglichkeit, voranmelden.' }
+      { q: 'Zielklinik?', a: 'Kardiologie mit Schrittmacher-Möglichkeit, voranmelden.' },
+      { q: 'Verlauf: Beim Umlagern wird er bewusstlos, der Monitor zeigt eine lange Pause ohne QRS. Was tust du?', a: 'Puls und Atmung max. 10 s prüfen – kein Puls: Reanimation beginnen. Pads sind schon geklebt, NA: Schrittmacher.' },
+      { q: 'Er kommt nach kurzer CPR wieder (HF 34). Was ist für die Übergabe wichtig?', a: 'Anzahl und Dauer der Bewusstlosigkeiten, Reanimationsdauer, EKG-Streifen ausdrucken bzw. speichern, Medikamente (Betablocker? Digitalis?).' }
     ],
     fehler: ['Patient sitzend gelassen', 'Pads nicht geklebt'] },
 
@@ -335,7 +351,9 @@ RS.faelle = [
       { q: 'Wie nennt man das, was ist das Risiko?', a: 'Status epilepticus (> 5 min). Hypoxie, Aspiration, Hirnschaden – Notfall.' },
       { q: 'Maßnahmen während des Krampfs?', a: 'Vor Verletzungen schützen, nicht festhalten, nichts in den Mund, O₂ vorhalten, Zeit dokumentieren, NA nachfordern.' },
       { q: 'Medikament?', a: 'Benzodiazepin nach SOP/NA: z. B. Midazolam 10 mg i.n. oder i.m. (Buccolam/Nasenapplikator), sonst i.v.' },
-      { q: 'Nach dem Anfall?', a: 'Atemweg, Absaugen, stabile Seitenlage, BZ, Temperatur, Verletzungen suchen. Atemdepression nach Benzodiazepin möglich → Beutel bereit. Klinik.' }
+      { q: 'Nach dem Anfall?', a: 'Atemweg, Absaugen, stabile Seitenlage, BZ, Temperatur, Verletzungen suchen. Atemdepression nach Benzodiazepin möglich → Beutel bereit. Klinik.' },
+      { q: 'Verlauf: Nach Midazolam krampft er nicht mehr, atmet aber nur 6/min, SpO₂ 86 %. Was jetzt?', a: 'Atemdepression durch Benzodiazepin/postiktal: Atemweg frei, Beutel-Masken-Beatmung mit O₂, Monitoring. Antidot Flumazenil nur nach NA – kann neue Krämpfe auslösen.' },
+      { q: 'Warum ist „bekannte Epilepsie“ kein Grund, zu Hause zu bleiben?', a: 'Ein Status epilepticus ist immer ein Notfall – Ursache (Medikamentenspiegel, Infekt, Alkohol, Verletzung) muss in der Klinik geklärt werden.' }
     ],
     fehler: ['Patient festgehalten', 'Atemkontrolle nach Midazolam vergessen'] },
 
@@ -380,7 +398,9 @@ RS.faelle = [
       { q: 'Was vermutest du?', a: 'Fremdkörperaspiration (plötzlich beim Spielen/Essen, kein Infekt).' },
       { q: 'Husten ineffektiv, Kind bei Bewusstsein – was tust du?', a: 'Kopf tief über den Unterarm: 5 Rückenschläge zwischen die Schulterblätter, dann (unter 1 Jahr) 5 Thoraxstöße, bei Kindern über 1 Jahr 5 Oberbauchkompressionen – im Wechsel.' },
       { q: 'Kind wird bewusstlos?', a: 'Atemweg öffnen, sichtbaren Fremdkörper entfernen (nicht blind auswischen), 5 initiale Beatmungen, dann CPR 15 : 2. NA.' },
-      { q: 'Fremdkörper ist raus, Kind weint wieder. Fertig?', a: 'Nein – immer Kinderklinik: Reste in den Atemwegen, Verletzungen durch Thoraxstöße möglich.' }
+      { q: 'Fremdkörper ist raus, Kind weint wieder. Fertig?', a: 'Nein – immer Kinderklinik: Reste in den Atemwegen, Verletzungen durch Thoraxstöße möglich.' },
+      { q: 'Verlauf: Nach den Rückenschlägen hustet das Kind kräftig und schreit. Was tust du jetzt?', a: 'Wirksamer Husten → keine weiteren Schläge, zum Husten ermutigen, beobachten, O₂ vorhalten, Klinik.' },
+      { q: 'Was gibst du der Klinik mit?', a: 'Was verschluckt wurde (Spielzeug zeigen, z. B. Batterie oder Nuss!), Zeitpunkt, Maßnahmen, ob Bewusstlosigkeit/CPR.' }
     ],
     fehler: ['Blind im Mund gewischt', 'Nach Erfolg nicht in die Klinik'] },
 
@@ -391,7 +411,9 @@ RS.faelle = [
       { q: 'Schweregrad?', a: 'Anaphylaxie mit Atem- und Kreislaufbeteiligung – lebensbedrohlich.' },
       { q: 'Adrenalin – Dosis und Ort?', a: '6–12 Jahre: 0,3 mg i.m. in die Oberschenkelaußenseite (z. B. Pen 0,3 mg). Wiederholung nach 5–10 min möglich.' },
       { q: 'Weitere Maßnahmen?', a: 'O₂ hochdosiert, NA, Lagerung: Atemnot + Schock → halb liegend, Beine hoch. Salbutamol vernebelt bei Bronchospasmus (NA/SOP). Eltern einbeziehen.' },
-      { q: 'Klinik?', a: 'Immer – biphasische Reaktion möglich. Kinderklinik.' }
+      { q: 'Klinik?', a: 'Immer – biphasische Reaktion möglich. Kinderklinik.' },
+      { q: 'Verlauf: 5 Minuten nach dem Adrenalin keine Besserung, RR 70/40. Was tust du?', a: 'Zweite Adrenalin-Gabe i.m. (0,3 mg), O₂, flach mit Beinen hoch, NA (Volumen, Adrenalin i.v.).' },
+      { q: 'Wie berechnest du grob das Gewicht des 7-jährigen?', a: '(Alter + 4) × 2 = 22 kg – passt zu den angegebenen ca. 25 kg. Hilft der NA bei der Dosierung.' }
     ],
     fehler: ['Erst Antihistaminikum statt Adrenalin', 'Erwachsenen-Dosis gewählt'] },
 
@@ -549,7 +571,9 @@ RS.faelle = [
       { q: 'Was macht dich stutzig?', a: 'Blass, Übelkeit, Diabetiker (atypische Symptome!), Bradykardie, grenzwertiger RR – kein typischer „Hexenschuss“.' },
       { q: 'Welche Diagnostik sofort?', a: '12-Kanal-EKG innerhalb von 10 Minuten, RR beidseits (Dissektion?), Monitoring, Defi bereit.' },
       { q: 'Das EKG zeigt ST-Hebungen in II, III, aVF. Was jetzt?', a: 'STEMI (Hinterwand) → sofort RTW + NA nachfordern, Patient nicht laufen lassen, HKL voranmelden, kein Nitro (Hinterwand, RR grenzwertig).' },
-      { q: 'Was ist die wichtigste Lehre für den N-KTW?', a: 'Das Einsatzstichwort ist eine Vermutung der Leitstelle. Du bist Einsatzführer: Wenn der Patient kritischer ist als gemeldet, sofort nachfordern („Upgrade“).' }
+      { q: 'Was ist die wichtigste Lehre für den N-KTW?', a: 'Das Einsatzstichwort ist eine Vermutung der Leitstelle. Du bist Einsatzführer: Wenn der Patient kritischer ist als gemeldet, sofort nachfordern („Upgrade“).' },
+      { q: 'Verlauf: Während ihr auf den RTW wartet, wird er bewusstlos, Schnappatmung. Monitor: Kammerflimmern.', a: 'Sofort Reanimation: Defibrillation, dann 2 min CPR. Leitstelle über Stillstand informieren.' },
+      { q: 'Wer übernimmt bis zum Eintreffen von RTW/NA die Führung?', a: 'Du als Einsatzführer: Aufgaben verteilen (Drücken, Beatmen, Defi), Zeiten dokumentieren, bei Eintreffen strukturiert übergeben.' }
     ],
     fehler: ['Stichwort ungeprüft übernommen', '12-Kanal-EKG nicht geschrieben', 'Patient zum Fahrzeug laufen lassen'] },
 
